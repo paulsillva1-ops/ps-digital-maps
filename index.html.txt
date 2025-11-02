@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PS Digital Maps</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80')
+        center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #FFD700;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.3rem;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #000;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      border-bottom: 2px solid #FFD700;
+      display: inline-block;
+      padding-bottom: 8px;
+    }
+
+    .services, .packages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .card h3 {
+      color: #FFD700;
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      list-style: none;
+    }
+
+    .card ul li {
+      padding: 6px 0;
+    }
+
+    .contact {
+      text-align: center;
+      background-color: #000;
+      color: #fff;
+      padding: 60px 20px;
+    }
+
+    .contact a {
+      color: #FFD700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #111;
+      color: #bbb;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>PS Digital Maps</h1>
+    <p>Ajudamos sua empresa a crescer com visibilidade no Google Maps</p>
+  </header>
+
+  <section>
+    <h2>Sobre Nós</h2>
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=80" alt="Trabalho digital" class="hero-img">
+    <p style="text-align:center;">
+      A <strong>PS Digital Maps</strong> é especializada em otimizar a presença digital de empresas no Google Maps,
+      ajudando negócios locais a serem encontrados, ganharem destaque e aumentarem suas vendas.
+      Enquanto você cuida do seu negócio, nós cuidamos da sua visibilidade online.
+    </p>
+  </section>
+
+  <section>
+    <h2>O Que Fazemos</h2>
+    <div class="services">
+      <div class="card">
+        <h3>📍 Otimização no Google Maps</h3>
+        <ul>
+          <li>Criação e atualização da ficha da empresa</li>
+          <li>Correção de localização e horários</li>
+          <li>Padronização de dados e categorias</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>⭐ Publicidade e Postagens</h3>
+        <ul>
+          <li>Postagens mensais e promoções</li>
+          <li>Gestão de avaliações e respostas</li>
+          <li>Relatórios de desempenho</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🎯 Estratégias de Visibilidade</h3>
+        <ul>
+          <li>Destaque nos resultados locais</li>
+          <li>Melhoria nas fotos e descrições</li>
+          <li>Consultoria personalizada</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Nossos Pacotes</h2>
+    <div class="packages">
+      <div class="card">
+        <h3>🌱 Presença Garantida</h3>
+        <p><strong>Ideal para:</strong> Quem quer aparecer no Google</p>
+        <p><strong>Inclui:</strong> Criação e ajustes básicos</p>
+        <p><strong>Valor:</strong> R$ 60/mês</p>
+      </div>
+
+      <div class="card">
+        <h3>🚀 Negócio Ativo</h3>
+        <p><strong>Ideal para:</strong> Quem quer crescer online</p>
+        <p><strong>Inclui:</strong> Atualizações + postagens</p>
+        <p><strong>Valor:</strong> R$ 150/mês</p>
+      </div>
+
+      <div class="card">
+        <h3>🌟 Visibilidade Total</h3>
+        <p><strong>Ideal para:</strong> Quem quer deixar tudo comigo</p>
+        <p><strong>Inclui:</strong> Gestão completa e SEO local</p>
+        <p><strong>Valor:</strong> R$ 230/mês</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contato</h2>
+    <p>📲 <a href="https://wa.me/5585986401912">WhatsApp: 55 85 986401912</a></p>
+    <p>📧 <a href="mailto:paulsillva1@gmail.com">paulsillva1@gmail.com</a></p>
+    <p>📸 <a href="https://www.instagram.com/paulodasillva/">@paulodasillva</a></p>
+  </section>
+
+  <footer>
+    © 2025 PS Digital Maps — Todos os direitos reservados.<br>
+    “Dê um UP no seu negócio com visibilidade no Google.”
+  </footer>
+
+</body>
+</html>
